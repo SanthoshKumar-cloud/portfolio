@@ -1,0 +1,717 @@
+<div class="site-shell">
+  <div #customCursor class="custom-cursor" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand-mark" href="#home" aria-label="Santhosh Kumar — home">
+      <span class="brand-monogram">SK</span>
+      <span class="brand-label">SANTHOSH<span class="text-accent">.</span>KUMAR</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Selected work</a>
+      <a href="#skills">Expertise</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="availability" href="#contact">
+        <span class="availability-dot"></span>
+        <span>Chennai, India</span>
+      </a>
+      <button
+        class="theme-toggle"
+        type="button"
+        (click)="toggleTheme()"
+        [attr.aria-label]="theme() === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'"
+        [attr.title]="theme() === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'"
+      >
+        @if (theme() === 'dark') {
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+        } @else {
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.1A8.3 8.3 0 0 1 8.9 3.8 8.4 8.4 0 1 0 20.2 15.1Z"></path>
+          </svg>
+        }
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+      <canvas #particleCanvas class="particle-canvas" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <div class="hero-overline">
+          <span class="overline-line"></span>
+          <span>SOFTWARE ENGINEER · CHENNAI, INDIA</span>
+        </div>
+
+        <h1 id="hero-title">
+          I build what<br />
+          <span class="hero-muted">comes after</span><br />
+          <span class="hero-gradient">legacy.</span>
+        </h1>
+
+        <p class="hero-description">
+          Full-stack and AI-assisted engineering. Thoughtful modernization. Systems that move business forward.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">
+            Explore selected work
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M4 10h12m-5-5 5 5-5 5"></path>
+            </svg>
+          </a>
+          <a class="button button-quiet" href="Santhosh_Kumar_Resume.pdf" download>
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 14v2h12v-2"></path>
+            </svg>
+            Download Resume
+          </a>
+        </div>
+
+        <div class="hero-proof">
+          <span><strong>3+</strong> years building software</span>
+          <span class="proof-divider"></span>
+          <span><strong>3</strong> production modules</span>
+          <span class="proof-divider"></span>
+          <span><strong>~40%</strong> faster legacy workflows</span>
+        </div>
+      </div>
+
+      <div class="hero-aside" aria-label="Engineering focus">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="orbit-core">
+          <span class="core-crosshair"></span>
+          <span class="core-label">SYSTEM<br />EVOLUTION</span>
+        </div>
+        <div class="orbit-tag orbit-tag-legacy">
+          <span class="tag-index">01</span>
+          <span>LEGACY SYSTEMS</span>
+        </div>
+        <div class="orbit-tag orbit-tag-enterprise">
+          <span class="tag-index">02</span>
+          <span>ENTERPRISE APPS</span>
+        </div>
+        <div class="orbit-tag orbit-tag-modern">
+          <span class="tag-index">03</span>
+          <span>MODERNIZATION</span>
+        </div>
+        <div class="orbit-tag orbit-tag-future">
+          <span class="tag-index">04</span>
+          <span>FUTURE ARCHITECTURE</span>
+        </div>
+        <span class="orbit-coordinate coordinate-top">13° 04′ N</span>
+        <span class="orbit-coordinate coordinate-bottom">80° 16′ E</span>
+      </div>
+
+      <a class="scroll-cue" href="#about">
+        <span class="scroll-line"></span>
+        <span>SCROLL TO EXPLORE</span>
+      </a>
+      <div class="hero-index" aria-hidden="true">PORTFOLIO / 2026</div>
+    </section>
+
+    <section class="intro-section section-wrap" id="about" aria-labelledby="about-title">
+      <div class="section-kicker reveal" #reveal>
+        <span class="kicker-number">01</span>
+        <span class="kicker-line"></span>
+        <span>THE ENGINEERING JOURNEY</span>
+      </div>
+
+      <div class="intro-layout">
+        <div class="intro-heading reveal" #reveal>
+          <h2 class="section-heading" id="about-title">
+            The best way forward<br />
+            <span class="text-muted">starts with understanding</span><br />
+            what came before.
+          </h2>
+        </div>
+        <div class="intro-copy reveal" #reveal>
+          <p>
+            I’m <strong>Santhosh Kumar</strong>, a software engineer who moves comfortably between
+            enterprise application delivery and the work of making established systems better.
+          </p>
+          <p>
+            At Renault Nissan Technology &amp; Business Centre India, I build Java and Angular
+            applications, support production systems, and have helped move a business-critical
+            workflow from UNIX to Linux. My approach brings the same discipline to each challenge:
+            understand the operating context, make the change verifiable, and leave the system
+            easier to run.
+          </p>
+          <div class="intro-signoff">
+            <span class="signoff-rule"></span>
+            <span>Engineer by craft. Modernizer by instinct.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="journey-track reveal" #reveal aria-label="Portfolio story: legacy systems to future architecture">
+        <div class="journey-node">
+          <span class="journey-dot"></span>
+          <span class="journey-index">01 / THE FOUNDATION</span>
+          <h3>Legacy systems</h3>
+          <p>Understand the workflows people rely on.</p>
+        </div>
+        <div class="journey-connector" aria-hidden="true"><span>→</span></div>
+        <div class="journey-node">
+          <span class="journey-dot"></span>
+          <span class="journey-index">02 / THE ENGINE</span>
+          <h3>Enterprise apps</h3>
+          <p>Build dependable APIs and applications.</p>
+        </div>
+        <div class="journey-connector" aria-hidden="true"><span>→</span></div>
+        <div class="journey-node">
+          <span class="journey-dot"></span>
+          <span class="journey-index">03 / THE TRANSITION</span>
+          <h3>Modernization</h3>
+          <p>Improve what exists, with production in mind.</p>
+        </div>
+        <div class="journey-connector" aria-hidden="true"><span>→</span></div>
+        <div class="journey-node">
+          <span class="journey-dot"></span>
+          <span class="journey-index">04 / THE HORIZON</span>
+          <h3>Future architecture</h3>
+          <p>Make the next change easier to deliver.</p>
+        </div>
+      </div>
+
+      <div class="stat-strip reveal" #reveal>
+        <div class="stat-item">
+          <span class="stat-value">3<span class="stat-plus">+</span></span>
+          <span class="stat-label">YEARS IN SOFTWARE ENGINEERING</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">03</span>
+          <span class="stat-label">PRODUCTION MODULES</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">~40<span class="stat-plus">%</span></span>
+          <span class="stat-label">LESS WORKFLOW PROCESSING TIME</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">03</span>
+          <span class="stat-label">ENGINEERS MENTORED</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section section-wrap" id="experience" aria-labelledby="experience-title">
+      <div class="section-kicker reveal" #reveal>
+        <span class="kicker-number">02</span>
+        <span class="kicker-line"></span>
+        <span>EXPERIENCE / 2023—NOW</span>
+      </div>
+
+      <div class="section-intro-row reveal" #reveal>
+        <div>
+          <h2 class="section-heading" id="experience-title">
+            Progress measured<br /><span class="text-muted">in systems improved.</span>
+          </h2>
+        </div>
+        <p class="section-intro-copy">
+          From feature delivery to production ownership, each step has built toward software that
+          works in the real world.
+        </p>
+      </div>
+
+      <article class="experience-card reveal" #reveal>
+        <div class="experience-date">
+          <span class="timeline-dot"></span>
+          <span>JUN 2023</span>
+          <span class="date-dash"></span>
+          <span>PRESENT</span>
+          <span class="experience-tenure">3+ YEARS</span>
+        </div>
+        <div class="experience-main">
+          <div class="experience-heading-row">
+            <div>
+              <span class="experience-overline">CURRENT ROLE · CHENNAI, INDIA</span>
+              <h3>Software Engineer</h3>
+              <p class="experience-title-detail">Java Full-Stack Developer</p>
+            </div>
+            <span class="experience-company-mark" aria-label="Renault Nissan Technology & Business Centre India">
+              <span>R</span><span>N</span>
+            </span>
+          </div>
+          <p class="experience-company">
+            Renault Nissan Technology &amp; Business Centre India
+          </p>
+
+          <div class="experience-impact-grid">
+            @for (milestone of [
+              { value: '~40%', label: 'FASTER LEGACY WORKFLOW PROCESSING' },
+              { value: '~30%', label: 'FEWER RECURRING PRODUCTION INCIDENTS' },
+              { value: '03', label: 'PRODUCTION MODULES DELIVERED' }
+            ]; track milestone.label) {
+              <div class="impact-stat">
+                <span>{{ milestone.value }}</span>
+                <small>{{ milestone.label }}</small>
+              </div>
+            }
+          </div>
+
+          <div class="milestone-list">
+            @for (milestone of careerMilestones; track milestone.number) {
+              <div class="milestone-row">
+                <span class="milestone-number">{{ milestone.number }}</span>
+                <div>
+                  <h4>{{ milestone.title }}</h4>
+                  <p>{{ milestone.description }}</p>
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="projects-section section-wrap" id="work" aria-labelledby="projects-title">
+      <div class="section-kicker reveal" #reveal>
+        <span class="kicker-number">03</span>
+        <span class="kicker-line"></span>
+        <span>SELECTED WORK</span>
+      </div>
+
+      <div class="section-intro-row reveal" #reveal>
+        <div>
+          <h2 class="section-heading" id="projects-title">
+            Practical work.<br /><span class="text-muted">Lasting outcomes.</span>
+          </h2>
+        </div>
+        <p class="section-intro-copy">
+          Two different engineering challenges. One consistent goal: deliver a useful change that
+          stands up in production.
+        </p>
+      </div>
+
+      <div class="project-grid">
+        @for (project of projects; track project.number) {
+          <article class="project-card reveal" #reveal [class.project-featured]="project.number === '01'">
+            <div class="project-card-top">
+              <span class="project-number">{{ project.number }} / 02</span>
+              <span class="project-type">{{ project.type }}</span>
+            </div>
+
+            @if (project.number === '01') {
+              <div class="architecture-visual" aria-label="GRID application architecture">
+                <div class="architecture-node architecture-node-ui">
+                  <span class="node-symbol">◫</span>
+                  <span>ANGULAR</span>
+                </div>
+                <span class="architecture-wire" aria-hidden="true"><i></i></span>
+                <div class="architecture-node architecture-node-api">
+                  <span class="node-symbol">⌘</span>
+                  <span>REST API</span>
+                </div>
+                <span class="architecture-wire" aria-hidden="true"><i></i></span>
+                <div class="architecture-node architecture-node-data">
+                  <span class="node-symbol">▤</span>
+                  <span>MYSQL</span>
+                </div>
+                <div class="architecture-caption">
+                  <span class="architecture-pulse"></span>
+                  JAVA · SPRING BOOT · MICROSERVICES
+                </div>
+              </div>
+            } @else {
+              <div class="migration-visual" aria-label="UNIX to Linux migration with output validation">
+                <div class="migration-server migration-legacy">
+                  <span class="server-label">SOURCE</span>
+                  <span class="server-name">UNIX</span>
+                  <span class="server-caption">EXISTING WORKFLOW</span>
+                </div>
+                <div class="migration-flow">
+                  <span class="flow-label">MIGRATE</span>
+                  <span class="flow-line"><i></i></span>
+                  <span class="flow-check">✓</span>
+                  <span class="flow-label">VERIFY</span>
+                </div>
+                <div class="migration-server migration-target">
+                  <span class="server-label">TARGET</span>
+                  <span class="server-name">LINUX</span>
+                  <span class="server-caption">EQUIVALENT OUTPUT</span>
+                </div>
+              </div>
+            }
+
+            <div class="project-heading">
+              <div>
+                <span class="project-category">{{ project.type }}</span>
+                <h3>{{ project.name }}</h3>
+              </div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="project-summary">{{ project.summary }}</p>
+
+            <div class="project-detail">
+              <h4>THE BUSINESS PROBLEM</h4>
+              <p>{{ project.problem }}</p>
+            </div>
+            <div class="project-detail">
+              <h4>THE SOLUTION</h4>
+              <p>{{ project.solution }}</p>
+            </div>
+            <div class="project-detail project-impact">
+              <h4>DOCUMENTED IMPACT</h4>
+              <p>{{ project.impact }}</p>
+            </div>
+            <div class="contributions-block">
+              <h4>KEY CONTRIBUTIONS</h4>
+              <ul>
+                @for (contribution of project.contributions; track contribution) {
+                  <li>{{ contribution }}</li>
+                }
+              </ul>
+            </div>
+            <div class="tech-stack">
+              <span class="tech-label">TECHNOLOGIES</span>
+              <div class="tech-list">
+                @for (technology of project.technologies; track technology) {
+                  <span class="tech-chip">{{ technology }}</span>
+                }
+              </div>
+            </div>
+          </article>
+        }
+      </div>
+    </section>
+
+    <section class="skills-section section-wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-kicker reveal" #reveal>
+        <span class="kicker-number">04</span>
+        <span class="kicker-line"></span>
+        <span>ENGINEERING TOOLKIT</span>
+      </div>
+
+      <div class="section-intro-row reveal" #reveal>
+        <div>
+          <h2 class="section-heading" id="skills-title">
+            The right tool.<br /><span class="text-muted">For the right layer.</span>
+          </h2>
+        </div>
+        <p class="section-intro-copy">
+          A full-stack foundation shaped by application delivery, secure integration, and the realities
+          of production.
+        </p>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skill-card-grid">
+          @for (group of skillGroups; track group.title; let index = $index) {
+            <article class="skill-card reveal" #reveal [style.--card-index]="index">
+              <div class="skill-card-top">
+                <span class="skill-card-index">{{ group.eyebrow }}</span>
+                <span class="skill-card-symbol" aria-hidden="true">{{ ['◈', '⌘', '⛨', '⇄', '◎'][index] }}</span>
+              </div>
+              <h3>{{ group.title }}</h3>
+              <div class="skill-tags">
+                @for (skill of group.skills; track skill) {
+                  <span class="skill-tag">{{ skill }}</span>
+                }
+              </div>
+            </article>
+          }
+        </div>
+
+        <aside class="radar-card reveal" #reveal>
+          <div class="radar-heading">
+            <span class="skill-card-index">CAPABILITY MAP</span>
+            <h3>Engineering breadth</h3>
+            <p>Skill areas named in the résumé. Counts show listed technologies and practices—not a proficiency score.</p>
+          </div>
+          <div class="radar-chart-wrap">
+            <svg class="radar-chart" viewBox="0 0 220 220" role="img" aria-labelledby="radar-title radar-desc">
+              <title id="radar-title">Skill coverage by engineering domain</title>
+              <desc id="radar-desc">Five-axis chart based on the number of skills and practices listed for each domain.</desc>
+              <g class="radar-grid">
+                <polygon points="110,89 130,103 122,127 98,127 90,103"></polygon>
+                <polygon points="110,68 150,97 134,144 86,144 70,97"></polygon>
+                <polygon points="110,47 170,90 147,161 73,161 50,90"></polygon>
+                <polygon points="110,26 190,84 160,178 60,178 30,84"></polygon>
+                <line x1="110" y1="110" x2="110" y2="26"></line>
+                <line x1="110" y1="110" x2="190" y2="84"></line>
+                <line x1="110" y1="110" x2="160" y2="178"></line>
+                <line x1="110" y1="110" x2="60" y2="178"></line>
+                <line x1="110" y1="110" x2="30" y2="84"></line>
+              </g>
+              <polygon class="radar-shape" [attr.points]="radarPolygonPoints"></polygon>
+              <g class="radar-points">
+                @for (point of radarPoints; track point.title) {
+                  <circle [attr.cx]="point.x" [attr.cy]="point.y" r="3">
+                    <title>{{ point.title }}</title>
+                  </circle>
+                }
+              </g>
+            </svg>
+            <span class="radar-label radar-label-top">BACKEND &amp; APIs</span>
+            <span class="radar-label radar-label-right">FRONTEND</span>
+            <span class="radar-label radar-label-bottom-right">DATA &amp; SECURITY</span>
+            <span class="radar-label radar-label-bottom-left">PLATFORMS</span>
+            <span class="radar-label radar-label-left">ENGINEERING</span>
+          </div>
+          <div class="radar-legend"><span></span> NAMED AREAS · RESUME INVENTORY</div>
+        </aside>
+      </div>
+
+      <div class="stack-visual reveal" #reveal>
+        <div class="stack-heading">
+          <span class="skill-card-index">A DELIVERY PATH</span>
+          <h3>From interface to data.</h3>
+          <p>Representative stack documented in the GRID project.</p>
+        </div>
+        <div class="stack-flow" aria-label="Angular user interface connects to REST APIs, Spring Boot services, and MySQL">
+          <div class="stack-layer">
+            <span class="stack-layer-index">01</span>
+            <span class="stack-layer-name">Interface</span>
+            <span class="stack-layer-tech">Angular · TypeScript</span>
+          </div>
+          <span class="stack-arrow" aria-hidden="true">→</span>
+          <div class="stack-layer">
+            <span class="stack-layer-index">02</span>
+            <span class="stack-layer-name">Integration</span>
+            <span class="stack-layer-tech">REST APIs</span>
+          </div>
+          <span class="stack-arrow" aria-hidden="true">→</span>
+          <div class="stack-layer">
+            <span class="stack-layer-index">03</span>
+            <span class="stack-layer-name">Services</span>
+            <span class="stack-layer-tech">Java · Spring Boot</span>
+          </div>
+          <span class="stack-arrow" aria-hidden="true">→</span>
+          <div class="stack-layer">
+            <span class="stack-layer-index">04</span>
+            <span class="stack-layer-name">Data</span>
+            <span class="stack-layer-tech">MySQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="recognition-section section-wrap" id="recognition" aria-labelledby="recognition-title">
+      <div class="section-kicker reveal" #reveal>
+        <span class="kicker-number">05</span>
+        <span class="kicker-line"></span>
+        <span>RECOGNITION &amp; LEARNING</span>
+      </div>
+
+      <div class="section-intro-row reveal" #reveal>
+        <div>
+          <h2 class="section-heading" id="recognition-title">
+            Good engineering<br /><span class="text-muted">keeps moving.</span>
+          </h2>
+        </div>
+        <p class="section-intro-copy">
+          Recognized for team impact, backed by an engineering foundation, and continuing to grow.
+        </p>
+      </div>
+
+      <div class="recognition-grid">
+        <article class="recognition-card award-card reveal" #reveal>
+          <div class="recognition-icon" aria-hidden="true">✳</div>
+          <span class="recognition-type">AWARD · 2025</span>
+          <h3>Champions Crew Award</h3>
+          <p>
+            Recognized at RNTBCI for outstanding cross-functional teamwork and strong software
+            engineering performance.
+          </p>
+          <span class="recognition-foot">RENAULT NISSAN TECHNOLOGY &amp; BUSINESS CENTRE INDIA</span>
+        </article>
+
+        <article class="recognition-card certification-card reveal" #reveal>
+          <div class="recognition-icon cloud-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <path d="M9 24.5h15.2a5.3 5.3 0 0 0 .4-10.6 8.1 8.1 0 0 0-15.5-1.3A5.9 5.9 0 0 0 9 24.5Z"></path>
+              <path d="m13 19 2.2 2.2 4.3-4.6"></path>
+            </svg>
+          </div>
+          <span class="recognition-type">CERTIFICATION · 2026</span>
+          <h3>Google Cloud Associate Cloud Engineer</h3>
+          <p>Google Cloud · Associate Cloud Engineer (GCP ACE).</p>
+          <span class="recognition-foot">GOOGLE CLOUD</span>
+        </article>
+
+        <article class="recognition-card education-card reveal" #reveal>
+          <div class="recognition-icon" aria-hidden="true">⌂</div>
+          <span class="recognition-type">EDUCATION · 2023</span>
+          <h3>Bachelor of Engineering</h3>
+          <p>Computer Science and Engineering · SRM Valliammai Engineering College.</p>
+          <div class="education-score">
+            <span>8.47</span><span>/ 10 CGPA</span>
+          </div>
+          <p class="education-program">
+            Full-stack engineering program · Java, Spring Boot, Angular, TypeScript, REST APIs,
+            MySQL, OOP, data structures, algorithms &amp; Agile/Scrum.
+          </p>
+          <span class="recognition-foot">THANTHAI ROEVER MATRIC HR. SEC. SCHOOL · CLASS XII · 80.6% · 2019</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="console-section section-wrap" id="console" aria-labelledby="console-title">
+      <div class="section-kicker reveal" #reveal>
+        <span class="kicker-number">06</span>
+        <span class="kicker-line"></span>
+        <span>INTERACTIVE TERMINAL</span>
+      </div>
+
+      <div class="console-intro reveal" #reveal>
+        <div>
+          <h2 class="section-heading" id="console-title">
+            A little more<br /><span class="text-muted">hands-on.</span>
+          </h2>
+        </div>
+        <p class="section-intro-copy">
+          A tiny command line, backed by the same portfolio data. Pick a command or type one below.
+        </p>
+      </div>
+
+      <div class="terminal-window reveal" #reveal>
+        <div class="terminal-topbar">
+          <div class="terminal-controls" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="terminal-title">santhosh@portfolio — bash</span>
+          <span class="terminal-status"><span></span> ONLINE</span>
+        </div>
+        <div class="terminal-body" aria-live="polite" aria-label="Developer console output">
+          @for (line of consoleLines(); track $index) {
+            <p class="terminal-line" [class.terminal-command]="line.kind === 'input'">
+              {{ line.text }}
+            </p>
+          }
+          <form class="terminal-form" (submit)="runCommand($event)">
+            <label for="console-input">
+              <span class="terminal-prompt">visitor&#64;portfolio:~$</span>
+              <input
+                #consoleInput
+                id="console-input"
+                name="command"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                aria-label="Type a portfolio console command"
+                placeholder="type a command..."
+              />
+            </label>
+            <button type="submit" class="terminal-submit" aria-label="Run command">↵</button>
+          </form>
+        </div>
+        <div class="terminal-commands">
+          <span class="command-hint">TRY</span>
+          @for (command of commands; track command) {
+            <button type="button" class="command-chip" (click)="focusConsole(command)">
+              {{ command }}
+            </button>
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="github-section section-wrap" id="github" aria-labelledby="github-title">
+      <div class="section-kicker reveal" #reveal>
+        <span class="kicker-number">07</span>
+        <span class="kicker-line"></span>
+        <span>OPEN SOURCE / IN THE OPEN</span>
+      </div>
+
+      <div class="github-card reveal" #reveal>
+        <div class="github-copy">
+          <span class="github-eyebrow"><span class="github-pulse"></span> GITHUB ACTIVITY</span>
+          <h2 id="github-title">Good work deserves<br /><span class="text-muted">a clear signal.</span></h2>
+          <p>
+            The résumé doesn’t include a GitHub profile URL, so this portfolio doesn’t invent activity
+            or attribute repositories to someone else. Add a verified profile link when one is ready
+            to share.
+          </p>
+          <a class="github-profile-note" href="#contact">
+            <span class="profile-placeholder-icon">⌘</span>
+            <span>PUBLIC PROFILE URL NOT PROVIDED</span>
+            <span class="note-arrow">↗</span>
+          </a>
+        </div>
+        <div class="github-visual" aria-hidden="true">
+          <div class="github-orbit github-orbit-outer"></div>
+          <div class="github-orbit github-orbit-inner"></div>
+          <div class="github-glyph">⌘</div>
+          <span class="github-code github-code-top">git status</span>
+          <span class="github-code github-code-bottom">work in progress_</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-background-grid" aria-hidden="true"></div>
+      <div class="section-kicker reveal" #reveal>
+        <span class="kicker-number">08</span>
+        <span class="kicker-line"></span>
+        <span>LET’S BUILD WHAT’S NEXT</span>
+      </div>
+
+      <div class="contact-layout reveal" #reveal>
+        <div>
+          <span class="contact-overline"><span></span> GOOD SYSTEMS START WITH A CONVERSATION</span>
+          <h2 id="contact-title">
+            Have a system<br />
+            ready for its<br />
+            <span class="contact-gradient">next chapter?</span>
+          </h2>
+          <p class="contact-copy">
+            For engineering opportunities, thoughtful modernization, or a conversation about building
+            dependable applications.
+          </p>
+          <a class="button button-primary contact-cta" href="mailto:santhoshkumara226@gmail.com">
+            Start a conversation
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M4 10h12m-5-5 5 5-5 5"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="contact-card">
+          <span class="contact-card-label">CONTACT DETAILS</span>
+          <a class="contact-detail" href="mailto:santhoshkumara226@gmail.com">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20"><path d="M3 5.5 10 11l7-5.5M4 4h12a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"></path></svg>
+            </span>
+            <span><small>EMAIL</small>santhoshkumara226&#64;gmail.com</span>
+            <span class="contact-link-arrow">↗</span>
+          </a>
+          <a class="contact-detail" href="tel:+918056197475">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20"><path d="M6.2 3.4 8.4 7 6.9 8.5a11 11 0 0 0 4.6 4.6l1.5-1.5 3.6 2.2-.5 2.7a1.5 1.5 0 0 1-1.7 1.2C8 16.9 3.1 12 2.3 5.6A1.5 1.5 0 0 1 3.5 4l2.7-.6Z"></path></svg>
+            </span>
+            <span><small>PHONE</small>+91 80561 97475</span>
+            <span class="contact-link-arrow">↗</span>
+          </a>
+          <div class="contact-detail contact-location">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20"><path d="M16 8.2c0 4.3-6 9.3-6 9.3S4 12.5 4 8.2a6 6 0 1 1 12 0Z"></path><circle cx="10" cy="8" r="2"></circle></svg>
+            </span>
+            <span><small>BASED IN</small>Chennai, Tamil Nadu, India</span>
+          </div>
+          <div class="contact-divider"></div>
+          <p class="contact-social-note">LinkedIn is referenced in the résumé; a profile URL was not provided.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home"><span class="brand-monogram">SK</span> SANTHOSH<span>.</span>KUMAR</a>
+    <p>Built with care, from the ground up.</p>
+    <a class="footer-back-top" href="#home" aria-label="Back to top">BACK TO TOP <span>↑</span></a>
+  </footer>
+
+  @if (showBackToTop()) {
+    <button class="back-to-top" type="button" (click)="scrollToTop()" aria-label="Back to top">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 12 5-5 5 5"></path></svg>
+    </button>
+  }
+</div>
