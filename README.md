@@ -11,7 +11,7 @@ A responsive Angular 20 portfolio based on the supplied résumé. The story foll
 - A downloadable copy of the supplied résumé at `public/Santhosh_Kumar_Resume.pdf`.
 - Search metadata, `robots.txt`, `sitemap.xml`, and a GitHub Pages Actions workflow.
 
-The résumé mentions LinkedIn but does not contain its URL or a GitHub profile. No social links or GitHub activity are fabricated. The project is described without adding unreported technologies, certifications, awards, or impact figures.
+The portfolio links to the supplied GitHub and LinkedIn profiles without inventing GitHub activity. The project is described without adding unreported technologies, certifications, awards, or impact figures.
 
 ## Run locally
 
